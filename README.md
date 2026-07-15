@@ -13,4 +13,4 @@ Defines provenance requirements for proof artifacts produced under the Proof Pro
 
 ## License
 
-CC BY 4.0 — Attribution to Craig Thomas Ellrod required.
+CC BY 4.0 — Attribution to Craig Ellrod required.
