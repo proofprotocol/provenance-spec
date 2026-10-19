@@ -5,7 +5,7 @@
 **Document ID:** PP-SPEC-011  
 **Version:** 1.1  
 **Status:** Published  
-**License:** Greater Good Commercial License 1.0 (GGL-C-1.0); text CC BY 4.0 under Part S. See LICENSE.md.
+**License:** Proof Protocol License 1.0; text Apache License 2.0 under Part A. See LICENSE.md.
 **Maintained by:** Proof Economy™ Standards Alliance (PESA)  
 **Repository:** https://github.com/proofprotocol  
 **Published:** 2026-07-14  
@@ -29,7 +29,7 @@ Without provenance, a proof artifact is a document. With provenance, it is evide
 
 ## Status of This Document
 
-This document is a published specification of the Proof Protocol™. It is released under the Creative Commons Attribution 4.0 International License (CC BY 4.0). You may copy, distribute, and adapt this specification for any purpose provided attribution is given to Craig Ellrod.
+This document is a published specification of the Proof Protocol™. It is released under the Apache License 2.0 License (Apache License 2.0). You may copy, distribute, and adapt this specification for any purpose provided attribution is given to Craig Ellrod.
 
 ---
 
@@ -300,4 +300,4 @@ Castle Rock, Colorado
 
 ---
 
-*CC BY 4.0 - Attribution to Craig Ellrod required.*
+*Apache License 2.0 - Attribution to Craig Ellrod required.*
