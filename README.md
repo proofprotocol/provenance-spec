@@ -29,7 +29,7 @@ Without provenance, a proof artifact is a document. With provenance, it is evide
 
 ## Status of This Document
 
-This document is a published specification of the Proof Protocol™. It is released under the Apache License 2.0 License (Apache License 2.0). You may copy, distribute, and adapt this specification for any purpose provided attribution is given to Craig Ellrod.
+This document is a published specification of the Proof Protocol™. It is released under the Apache License 2.0 License (Apache License 2.0). You may copy, distribute, and adapt this specification for any purpose provided attribution is given to Craig Thomas Ellrod.
 
 ---
 
@@ -294,10 +294,10 @@ A conforming implementation MUST be able to ignore an unknown extension and stil
 
 ## 10. Authors
 
-Craig Ellrod  
+Craig Thomas Ellrod  
 Castle Rock, Colorado  
 2026-07-14
 
 ---
 
-*Apache License 2.0 - Attribution to Craig Ellrod required.*
+*Apache License 2.0 - Attribution to Craig Thomas Ellrod required.*
