@@ -5,7 +5,7 @@
 **Document ID:** PP-SPEC-011  
 **Version:** 1.1  
 **Status:** Published  
-**License:** Proof Protocol License 1.1; text CC BY 4.0 from the December 2, 2026 release, earlier releases Apache License 2.0 (Part A6). See LICENSE.md.
+**License:** CC BY 4.0. See LICENSE.md.
 **Maintained by:** Craig Thomas Ellrod  
 **Repository:** https://github.com/proofprotocol  
 **Published:** 2026-07-14  
@@ -29,7 +29,7 @@ Without provenance, a proof artifact is a document. With provenance, it is evide
 
 ## Status of This Document
 
-This document is a published specification of the Proof Protocol™. It is released under the Creative Commons Attribution 4.0 International License (CC BY 4.0); earlier releases were released under the Apache License 2.0. You may copy, distribute, and adapt this specification for any purpose provided attribution is given to Craig Thomas Ellrod.
+This document is a published specification of the Proof Protocol™. It is released under the Creative Commons Attribution 4.0 International License (CC BY 4.0). You may copy, distribute, and adapt this specification for any purpose provided attribution is given to Craig Thomas Ellrod.
 
 ---
 
